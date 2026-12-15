@@ -2,7 +2,10 @@
 
 [English](./README.md) | **한국어**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:5a4fcf,100:70a5fd&height=220&section=header&text=6aneffy&fontSize=64&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=AI%20Solutions%20Builder&descSize=20&descAlignY=56" width="100%" alt="헤더"/>
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/6aneffy/6aneffy/main/assets/header-dark.svg"/>
+<img src="https://raw.githubusercontent.com/6aneffy/6aneffy/main/assets/header-light.svg" width="100%" alt="6aneffy - INNOCURVE AI 인공지능 개발 총괄"/>
+</picture>
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&center=true&vCenter=true&width=640&color=70A5FD&lines=AI+%EC%86%94%EB%A3%A8%EC%85%98+%EB%B9%8C%EB%8D%94;%EA%B0%9C%EB%B0%9C+%C2%B7+%EA%B5%90%EC%9C%A1+%C2%B7+%EC%BB%A8%EC%84%A4%ED%8C%85;%EB%A1%9C%EC%BB%AC+LLM+%26+%ED%8C%8C%EC%9D%B8%ED%8A%9C%EB%8B%9D;%EC%8B%A4%EC%A0%84%EC%97%90%EC%84%9C+%EC%93%B0%EC%9D%B4%EB%8A%94+AI%EB%A5%BC+%EB%A7%8C%EB%93%AD%EB%8B%88%EB%8B%A4.)](https://github.com/6aneffy)
 
@@ -70,5 +73,8 @@
 </div>
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:70a5fd,50:5a4fcf,100:1a1b27&height=120&section=footer" width="100%" alt="푸터"/>
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/6aneffy/6aneffy/main/assets/footer-dark.svg"/>
+<img src="https://raw.githubusercontent.com/6aneffy/6aneffy/main/assets/footer-light.svg" width="100%" alt="푸터"/>
+</picture>
 </div>

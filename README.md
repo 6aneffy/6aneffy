@@ -2,7 +2,10 @@
 
 **English** | [한국어](./README.ko.md)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:5a4fcf,100:70a5fd&height=220&section=header&text=6aneffy&fontSize=64&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=AI%20Solutions%20Builder&descSize=20&descAlignY=56" width="100%" alt="header"/>
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/6aneffy/6aneffy/main/assets/header-dark.svg"/>
+<img src="https://raw.githubusercontent.com/6aneffy/6aneffy/main/assets/header-light.svg" width="100%" alt="6aneffy - Head of AI Development at INNOCURVE AI"/>
+</picture>
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&center=true&vCenter=true&width=640&color=70A5FD&lines=AI+Solutions+Builder;Development+%C2%B7+Education+%C2%B7+Consulting;Local+LLMs+%26+Fine-tuning;Building+AI+that+ships.)](https://github.com/6aneffy)
 
@@ -70,5 +73,8 @@
 </div>
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:70a5fd,50:5a4fcf,100:1a1b27&height=120&section=footer" width="100%" alt="footer"/>
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/6aneffy/6aneffy/main/assets/footer-dark.svg"/>
+<img src="https://raw.githubusercontent.com/6aneffy/6aneffy/main/assets/footer-light.svg" width="100%" alt="footer"/>
+</picture>
 </div>
