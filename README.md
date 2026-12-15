@@ -51,20 +51,20 @@
 <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS"/>
 </p>
 
-## Certifications
+## Certifications & Credentials
 
 <div align="center">
 <a href="https://www.openbadge-global.com/api/v1.0/openBadge/v2/Wallet/Public/GetAssertionShare/T2VqQXZhRWQwZDk0L0FqeXVXZXdNZz09">
-<img src="./assets/aice-associate.png" width="120" alt="AICE Associate"/>
+<img src="./assets/aice-associate.png" width="90" alt="AICE Associate"/>
 </a>
 
 **AICE Associate** — AI Certificate for Everyone
 </div>
 
 <div align="center">
-<a href="https://oaiacademy.credential.net/b4e20c64-c845-454f-9ae0-e3bfda170856"><img src="./assets/openai-ai-foundations.png" width="120" alt="OpenAI Academy - AI Foundations"/></a>
-<a href="https://oaiacademy.credential.net/204f7716-bf00-4133-b82a-df00be07ab27"><img src="./assets/openai-applied-ai-foundations.png" width="120" alt="OpenAI Academy - Applied AI Foundations"/></a>
-<a href="https://oaiacademy.credential.net/1fc3f121-2579-4e82-97ec-062ba033dcbe"><img src="./assets/openai-agents-and-workflows.png" width="120" alt="OpenAI Academy - Agents and Workflows"/></a>
+<a href="https://oaiacademy.credential.net/b4e20c64-c845-454f-9ae0-e3bfda170856"><img src="./assets/openai-ai-foundations.png" width="90" alt="OpenAI Academy - AI Foundations"/></a>
+<a href="https://oaiacademy.credential.net/204f7716-bf00-4133-b82a-df00be07ab27"><img src="./assets/openai-applied-ai-foundations.png" width="90" alt="OpenAI Academy - Applied AI Foundations"/></a>
+<a href="https://oaiacademy.credential.net/1fc3f121-2579-4e82-97ec-062ba033dcbe"><img src="./assets/openai-agents-and-workflows.png" width="90" alt="OpenAI Academy - Agents and Workflows"/></a>
 
 **OpenAI Academy — Apply AI at Work** · [Pathway Completion Certificate](https://oaiacademy.credential.net/7b150585-96d9-4b4d-991e-276746e68cce)
 </div>
