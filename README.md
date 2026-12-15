@@ -4,7 +4,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:5a4fcf,100:70a5fd&height=220&section=header&text=6aneffy&fontSize=64&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=AI%20Solutions%20Builder&descSize=20&descAlignY=56" width="100%" alt="header"/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&center=true&vCenter=true&width=640&color=70A5FD&lines=AI+Solutions+Builder;Development+%C2%B7+Education+%C2%B7+Consulting;Local+LLMs+%26+Fine-tuning+on+DGX+Spark;Building+AI+that+ships.)](https://github.com/6aneffy)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&center=true&vCenter=true&width=640&color=70A5FD&lines=AI+Solutions+Builder;Development+%C2%B7+Education+%C2%B7+Consulting;Local+LLMs+%26+Fine-tuning;Building+AI+that+ships.)](https://github.com/6aneffy)
 
 <img src="https://komarev.com/ghpvc/?username=6aneffy&style=for-the-badge&color=5a4fcf" alt="profile views"/>
 
@@ -69,10 +69,6 @@
 **OpenAI Academy — Apply AI at Work** · [Pathway Completion Certificate](https://oaiacademy.credential.net/7b150585-96d9-4b4d-991e-276746e68cce)
 </div>
 
-## Contributions in 3D
-
 <div align="center">
-<img src="https://raw.githubusercontent.com/6aneffy/6aneffy/main/profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution graph"/>
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:70a5fd,50:5a4fcf,100:1a1b27&height=120&section=footer" width="100%" alt="footer"/>
 </div>
