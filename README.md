@@ -65,6 +65,14 @@
 </div>
 
 <div align="center">
+<a href="https://catalog-education.oracle.com/pls/certview/sharebadge?id=C06960A427B9A5F64005CC75BB0EFE54E3667B9B8ECE37A5CD0B59E9AAB6F887">
+<img src="./assets/oracle-agentic-ai-foundations-associate.png" width="90" alt="Oracle Certified Foundations Associate - Agentic AI"/>
+</a>
+
+**Oracle Certified Foundations Associate** — Agentic AI
+</div>
+
+<div align="center">
 <a href="https://oaiacademy.credential.net/b4e20c64-c845-454f-9ae0-e3bfda170856"><img src="./assets/openai-ai-foundations.png" width="90" alt="OpenAI Academy - AI Foundations"/></a>
 <a href="https://oaiacademy.credential.net/204f7716-bf00-4133-b82a-df00be07ab27"><img src="./assets/openai-applied-ai-foundations.png" width="90" alt="OpenAI Academy - Applied AI Foundations"/></a>
 <a href="https://oaiacademy.credential.net/1fc3f121-2579-4e82-97ec-062ba033dcbe"><img src="./assets/openai-agents-and-workflows.png" width="90" alt="OpenAI Academy - Agents and Workflows"/></a>
