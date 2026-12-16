@@ -79,10 +79,3 @@
 
 **OpenAI Academy — Apply AI at Work** · [과정 수료증](https://oaiacademy.credential.net/7b150585-96d9-4b4d-991e-276746e68cce)
 </div>
-
-<div align="center">
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/6aneffy/6aneffy/main/assets/footer-dark.svg"/>
-<img src="https://raw.githubusercontent.com/6aneffy/6aneffy/main/assets/footer-light.svg" width="100%" alt="푸터"/>
-</picture>
-</div>
